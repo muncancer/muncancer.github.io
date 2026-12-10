@@ -30,8 +30,8 @@ Oral and poster presentations of ongoing research, mixed with panel discussions 
 ### Organizing Committee:
 * **Joakim Lindblad**, Prof., Centre for Image Analysis, Dept. of Information Technology, Uppsala University
 * **Christina Runow Stark**, Dr Med Sci., Center for Medical Dentistry, Folktandvården in Region Uppsala, Odontology and Maxillofacial Surgery, Dept. of Surgical Sciences, Uppsala University
-* **Jan-Michaél Hirsch**, Prof., Dept. of Surgical Sciences, Uppsala University, Folktandvården Stockholms län AB
 * **Bengt Hasséus**, Prof., Dept. of Oral Medicine and Pathology, Institute of Odontology, Sahlgrenska Academy, University of Gothenburg
+* **Vladimir Basic**, Dr., Dept. of Clinical Diagnostics, School of Health and Welfare, Jönköping University
 
 
 ## Most recent news
